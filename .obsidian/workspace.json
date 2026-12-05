@@ -11,14 +11,12 @@
             "id": "ec7a8cabd457c245",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "natural_language_processing_cmpt_413/02_text_classification.md",
-                "mode": "source",
-                "source": false
+                "file": "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_exact_dc.png"
               },
-              "icon": "lucide-file",
-              "title": "02_text_classification"
+              "icon": "lucide-image",
+              "title": "shape_00004857_exact_dc"
             }
           }
         ]
@@ -83,7 +81,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 263.265625
   },
   "right": {
     "id": "373d1124071d4457",
@@ -190,9 +188,36 @@
   },
   "active": "ec7a8cabd457c245",
   "lastOpenFiles": [
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_dmc.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_approx_dc.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00003173_flexicubes.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/qef_exact_hermite.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/qef_approximated_hermite.png",
+    "geometric_modeling_cmpt_464/neural_implicit_shapes_imnet.md",
+    "geometric_modeling_cmpt_464/isosurface_extraction_dual_contouring.md",
+    "gpu_architecture_and_programming_cmpt_479/cuda_2d_convolution_tiling_and_caching.md",
+    "geometric_modeling.md",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_flexicubes.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_ndc.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_exact_dc.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00003173_dmc.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00003173_ndc.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00003173_approx_dc.png",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/qef_exact.pdf",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/qef_approximated.pdf",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring",
+    "geometric_modeling_cmpt_464/assets/neural_implicit_shapes_imnet",
+    "geometric_modeling_cmpt_464/assets",
+    "geometric_modeling_cmpt_464",
     "gpu_architecture_and_programming_cmpt_479/cuda_fundamentals_blog.md",
-    "natural_language_processing_cmpt_413/03_logistic_regression.md",
+    "gpu_architecture_and_programming_cmpt_479/cuda_gemm_thread_mapping_and_coalescing.md",
+    "gpu_architecture_and_programming_cmpt_479/cuda_grids_gpu_architecture_and_scheduling.md",
+    "gpu_architecture_and_programming_cmpt_479/gptq_cuda_quantization.md",
+    "gpu_architecture_and_programming_cmpt_479/gpu_memory_and_performance.md",
+    "gpu_architecture_and_programming_cmpt_479/introduction_and_parallel_programming.md",
+    "gpu_architecture_and_programming_cmpt_479/tiled_and_vectorized_cuda_gemm.md",
     "natural_language_processing_cmpt_413/02_text_classification.md",
+    "natural_language_processing_cmpt_413/03_logistic_regression.md",
     "natural_language_processing_cmpt_413/01b_language_models.md",
     "natural_language_processing_cmpt_413/language_model_derivations.md",
     "natural_language_processing_cmpt_413/01a_history_and_representations.md",
@@ -212,23 +237,6 @@
     "Untitled.canvas",
     "gpu_architecture.md",
     "nlp.md",
-    "index.md",
-    "natural_language_processing_cmpt_413/04_neural_networks.md",
-    "gpu_architecture_and_programming_cmpt_479/introduction_and_parallel_programming.md",
-    "gpu_architecture_and_programming_cmpt_479/cuda_grids_gpu_architecture_and_scheduling.md",
-    "natural_language_processing_cmpt_413/lecture_05_word_vectors.md",
-    "raw_files/03_Memory_Perf_Optimizations.pdf.md",
-    "raw_files",
-    "gpu_architecture_and_programming_cmpt_479/gpu_memory_and_performance.md",
-    "natural_language_processing_cmpt_413/graphs/knowledge_graph.canvas",
-    "natural_language_processing_cmpt_413/lecture_06_word2vec.md",
-    "natural_language_processing_cmpt_413/lecture_04_neural_networks.md",
-    "natural_language_processing_cmpt_413/lecture_03_logistic_regression.md",
-    "natural_language_processing_cmpt_413/lecture_02_text_classification.md",
-    "natural_language_processing_cmpt_413/graphs/relationship_proposal.json",
-    "Untitled.base",
-    "gpu_architecture_and_programming_cmpt_479/raw_files/01_Introduction.pdf",
-    "gpu_architecture_and_programming_cmpt_479/raw_files/03_Memory_Perf_Optimizations.pdf",
-    "gpu_architecture_and_programming_cmpt_479/raw_files/02_Arch_Scheduling.pdf"
+    "natural_language_processing_cmpt_413/graphs/knowledge_graph.canvas"
   ]
 }

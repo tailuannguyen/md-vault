@@ -1,0 +1,10 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "status": "checkbox",
+    "blog-ready-status": "checkbox",
+    "published": "checkbox"
+  }
+}

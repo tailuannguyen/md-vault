@@ -5,6 +5,7 @@
 - [README](README.md): the vault's purpose and organization.
 - [Natural language processing](nlp.md): course overview and NLP lecture outline.
 - [GPU architecture and programming](gpu_architecture.md): course overview and GPU lecture outline.
+- [Geometric modeling in computer graphics](geometric_modeling.md): course overview and archived 3D geometric modeling assignments.
 
 The subject overviews link to their lecture notes and derivation companions. The instructions below explain how to maintain this vault.
 
@@ -98,25 +99,28 @@ When archiving completed coursework or projects from `../SFU_Fall_2026/` into th
 
 ### Handoff frontmatter schema
 
-- Apply this YAML frontmatter to assignment, project, and blog-pipeline notes (leave pure lecture and derivation notes without workflow frontmatter unless opted in):
+- Apply this YAML frontmatter to assignment, project, and blog-pipeline notes (leave pure lecture and derivation notes without workflow frontmatter unless opted in). Use YAML booleans (`false` / `true`) for `blog-ready-status` and `published` so they render as clickable checkboxes in Obsidian Properties:
 
 ```yaml
 ---
 title: "Descriptive Technical Title"
 course: CMPT 479/982
 type: assignment          # assignment | project | blog-draft
-status: needs-review      # draft -> needs-review -> ready-for-blog -> published
+blog-ready-status: false  # Checkbox: false until Luan approves for publishing
+published: false          # Checkbox: set to true by Agent 2 after publishing
 slug: descriptive-kebab-slug
 publish_target: blog      # blog | project | both
-updated: YYYY-MM-DD
+date: YYYY-MM-DD          # Assignment/project completion date (report date or last SFU_Fall_2026 commit date)
+updated: YYYY-MM-DD       # Date this vault note was created or edited
 tags:
   - cmpt479
   - cuda/gemm
 ---
 ```
 
+- **Determining `date`**: Set `date` to the actual completion date of the assignment or project in `../SFU_Fall_2026/` (not today's archiving date): use an explicit date recorded in the assignment report/`README.md` if present, otherwise run read-only `git -C ../SFU_Fall_2026 log -1 --format=%cs -- <assignment_path>` to get its final commit date.
 - Optional fields: `coauthors: ["Full Name"]` (added only by the owner when group-project co-authors should be credited publicly), plus `published_url` and `published_date` (written by Agent 2 after publishing).
-- **State machine boundary**: Agent 1 may use `status: draft` while working and must set `status: needs-review` when finished. Agent 1 must never set `ready-for-blog` or `published`.
+- **State machine boundary**: Agent 1 must always write `blog-ready-status: false` and `published: false` (never string values and never `true`). Only Luan checks `blog-ready-status: true` in Obsidian, and only Agent 2 checks `published: true`.
 
 ### Assignment and project note structure
 
@@ -126,7 +130,7 @@ tags:
   1. **Problem and motivation**: What task or system problem is solved and why naive baselines are inadequate.
   2. **Mathematical and architectural foundations**: Notation, objective functions, geometric/statistical/hardware models, and core equations. Link to existing vault lecture or derivation notes via sparse `[[wikilinks]]` where directly relevant.
   3. **Implementation details**: Concrete walkthrough of what was built in `src/`, `answer/`, `csrc/`, or notebooks—data layouts, model/kernel structure, thread/tile mappings, boundary conditions, and short illustrative code excerpts from the owner's implementation.
-  4. **Experimental results and visuals**: Verified benchmark tables, ablation comparisons, and visual comparisons, explicitly stating hardware, input sizes, and measurement scope (for example, kernel-only CUDA event time vs. host transfers; dev set vs. test set). Flag any missing or conflicting figure/metric with `<!-- TODO(verify): ... -->` rather than guessing.
+  4. **Experimental results and visuals**: Report measured numbers directly from the assignment's reports, `README.md`, logs, or CSVs as authoritative facts (assignments ran on school machines that are no longer reproducible). State whatever hardware, input size, and measurement scope *was* recorded (for example, kernel-only CUDA event time vs. host transfers; dev set vs. test set), and omit unrecorded environment metadata rather than flagging it. Reserve `<!-- TODO(verify): ... -->` strictly for genuine contradictions or missing core results—do **not** emit low-value `TODO(verify)` items for unrecorded `nvcc`/driver versions, `--ptxas-options=-v` logs, single-run vs. average confirmations, or unlogged GPU SKU specs.
   5. **Takeaways and failure modes**: Negative baselines, bottlenecks, numerical/geometric artifacts, and transferable engineering lessons.
 
 ### Vault assets and LaTeX math rules
