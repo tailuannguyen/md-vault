@@ -23,7 +23,7 @@ The scope extends beyond coursework to professional work, personal projects, hob
 - Do not create a separate file for every definition, formula, technique, or minor subtopic. Existing fine-grained notes are not a template to reproduce.
 - Keep notes focused and useful for review; preferring larger units does not mean adding unnecessary detail.
 - For lecture PDF conversions, deliver the lecture Markdown notes and substantial derivation notes where needed, and maintain the navigation hierarchy below. Do not add review guides, generated quizzes, separate index notes, source/coverage reports, graph files, relationship proposals, or JSON context exports unless newly requested.
-- Prefer plain headings, prose, equations, and useful examples. Avoid unnecessary frontmatter and decorative callouts.
+- Prefer plain headings, prose, equations, and useful examples. Avoid unnecessary frontmatter and decorative callouts in lecture and derivation notes; assignment, project, and blog-pipeline notes use only the minimal handoff YAML frontmatter defined below.
 
 ## Course content scope
 
@@ -76,3 +76,62 @@ The scope extends beyond coursework to professional work, personal projects, hob
 - Add or adjust concise descriptions and working links under the appropriate subject or area so the new material is easy to find; add a new area when the material warrants it. Verify affected README links before finishing.
 - Keep the README a brief overview and navigation entry point. Do not turn it into a review guide, source/coverage report, or detailed knowledge graph, and do not list areas that have no notes yet.
 - Reflect the notes that actually exist, preserve unrelated entries, and keep navigation links current when notes are renamed or reorganized within the requested work.
+
+## Assignment and project archival (Agent 1: Assignment Archivist)
+
+When archiving completed coursework or projects from `../SFU_Fall_2026/` into this vault, obey the workspace-wide read-only, anti-hallucination, privacy, and Git safety rules in `../AGENTS.md` alongside the vault conventions below.
+
+### Course folder and overview mapping
+
+- Map `SFU_Fall_2026` courses to root subject overviews and `snake_case` directories:
+  - `cmpt413` (CMPT 413/713): `nlp.md` → `natural_language_processing_cmpt_413/`
+  - `cmpt479` (CMPT 479/982): `gpu_architecture.md` → `gpu_architecture_and_programming_cmpt_479/`
+  - `cmpt464` (CMPT 464/764): `geometric_modeling.md` → `geometric_modeling_cmpt_464/`
+  - `cmpt419` (CMPT 419): `trustworthy_ai.md` → `trustworthy_ai_cmpt_419/`
+- When creating the first note for a course that lacks a subject overview, create its root overview note and directory, link it under `## Start here` in this `AGENTS.md`, and add it to `README.md` in the same task.
+- In each subject overview note, list archived coursework under `## Assignments and projects` (keeping lecture notes under `## Note outline` and standalone blog essays such as `cuda_fundamentals_blog.md` under `## Blog`).
+
+### Existing draft search and non-destructive merge
+
+- Before creating a new note, search the vault (`README.md`, subject overviews, `<course_dir>/*.md`, and existing blog drafts such as `gpu_architecture_and_programming_cmpt_479/cuda_fundamentals_blog.md`) for partial drafts or overlapping notes.
+- If a matching draft exists, **merge rather than overwrite**: preserve the owner's existing prose, voice, headings, and personal takeaways, and weave missing mathematical definitions, implementation details, verified benchmarks, and visuals around them. Only alter existing sentences to fix an objective technical error, and report any such fix in the task summary.
+
+### Handoff frontmatter schema
+
+- Apply this YAML frontmatter to assignment, project, and blog-pipeline notes (leave pure lecture and derivation notes without workflow frontmatter unless opted in):
+
+```yaml
+---
+title: "Descriptive Technical Title"
+course: CMPT 479/982
+type: assignment          # assignment | project | blog-draft
+status: needs-review      # draft -> needs-review -> ready-for-blog -> published
+slug: descriptive-kebab-slug
+publish_target: blog      # blog | project | both
+updated: YYYY-MM-DD
+tags:
+  - cmpt479
+  - cuda/gemm
+---
+```
+
+- Optional fields: `coauthors: ["Full Name"]` (added only by the owner when group-project co-authors should be credited publicly), plus `published_url` and `published_date` (written by Agent 2 after publishing).
+- **State machine boundary**: Agent 1 may use `status: draft` while working and must set `status: needs-review` when finished. Agent 1 must never set `ready-for-blog` or `published`.
+
+### Assignment and project note structure
+
+- Default to one substantial, standalone note per assignment or project, named by technical topic in lowercase `snake_case` (for example, `tiled_and_vectorized_cuda_gemm.md`, `neural_implicit_shapes_imnet.md`, `isosurface_extraction_dual_contouring.md`, `gptq_cuda_quantization.md`) rather than `hw3.md` or `assignment_1.md`.
+- Strip all student/computing IDs (`ltn7`, teammate IDs), instructor/TA names, grades, deadlines, Coursys/Gradescope/Notion URLs, and homework question numbers (`Q1`, `P2.4`). Paraphrase prompts into self-contained engineering or modeling problems.
+- Cover five cohesive areas using descriptive technical headings suited to the work:
+  1. **Problem and motivation**: What task or system problem is solved and why naive baselines are inadequate.
+  2. **Mathematical and architectural foundations**: Notation, objective functions, geometric/statistical/hardware models, and core equations. Link to existing vault lecture or derivation notes via sparse `[[wikilinks]]` where directly relevant.
+  3. **Implementation details**: Concrete walkthrough of what was built in `src/`, `answer/`, `csrc/`, or notebooks—data layouts, model/kernel structure, thread/tile mappings, boundary conditions, and short illustrative code excerpts from the owner's implementation.
+  4. **Experimental results and visuals**: Verified benchmark tables, ablation comparisons, and visual comparisons, explicitly stating hardware, input sizes, and measurement scope (for example, kernel-only CUDA event time vs. host transfers; dev set vs. test set). Flag any missing or conflicting figure/metric with `<!-- TODO(verify): ... -->` rather than guessing.
+  5. **Takeaways and failure modes**: Negative baselines, bottlenecks, numerical/geometric artifacts, and transferable engineering lessons.
+
+### Vault assets and LaTeX math rules
+
+- **Asset directory**: Copy selected figures/renders from `../SFU_Fall_2026/` into `<course_dir>/assets/<note_basename>/` using descriptive lowercase `snake_case` filenames (never move or modify source files in `SFU_Fall_2026/`, and never copy `.pt`/`.safetensors` weights or `.obj`/`.ply` meshes).
+- **PDF figure conversion**: If a source report stores plots as `.pdf` (such as `report_latex/figures/*.pdf`), convert the copied file inside `<course_dir>/assets/<note_basename>/` to `.svg` or high-resolution `.png` so Obsidian and web browsers render it inline.
+- **Image syntax**: Reference vault images using standard relative Markdown syntax (`![Descriptive alt text](assets/<note_basename>/figure_name.png)`) rather than `![[wikilink.png]]` so notes remain portable across Obsidian, terminal viewers, and Agent 2.
+- **Math syntax**: Use `$...$` for inline math and blank-line-delimited `$$...$$` blocks for display math. Expand any custom LaTeX `.tex` preamble macros (`\newcommand`) into standard LaTeX/KaTeX commands (`\mathbb{R}`, `\operatorname{...}`, `\mathbf{1}`, `\frac`, `\top`).
