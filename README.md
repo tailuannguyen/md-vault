@@ -9,6 +9,6 @@ The vault uses plain Markdown for Obsidian and terminal navigation. Notes cover 
 ## Coursework
 
 - [Natural language processing — CMPT 413/713](nlp.md): course overview and eight lecture notes, with linked foundational derivations for language models, logistic regression, neural networks, and Word2vec.
-- [GPU architecture and programming — CMPT 479/982](gpu_architecture.md): course overview and three notes on parallel programming, GPU architecture, and memory performance.
+- [GPU architecture and programming — CMPT 479/982](gpu_architecture.md): course overview, three lecture notes, and a short blog on CUDA fundamentals.
 
 Instructions for agents creating or updating notes are in [AGENTS.md](AGENTS.md).

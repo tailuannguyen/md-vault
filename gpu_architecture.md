@@ -28,3 +28,7 @@ The course connects GPU compute and memory architecture with heterogeneous data-
 - [Introduction and parallel programming](gpu_architecture_and_programming_cmpt_479/introduction_and_parallel_programming.md): parallel architectures and programming models, dependencies, CPU/GPU tradeoffs, Amdahl's law, host/device execution, CUDA indexing, and vector addition.
 - [CUDA grids, GPU architecture, and scheduling](gpu_architecture_and_programming_cmpt_479/cuda_grids_gpu_architecture_and_scheduling.md): multidimensional mapping, image and matrix kernels, GPU hardware hierarchy, block synchronization, waves, warps, divergence, occupancy, and device queries.
 - [GPU memory and performance](gpu_architecture_and_programming_cmpt_479/gpu_memory_and_performance.md): the roofline model, memory spaces, tiled matrix multiplication, shared-memory occupancy, coalescing, bank conflicts, vector accesses, coarsening, unrolling, and double buffering.
+
+## Blog
+
+- [What I'm learning about GPU computing with CUDA](gpu_architecture_and_programming_cmpt_479/cuda_fundamentals_blog.md): a short account of threads, warps, memory management, synchronization, and performance fundamentals.
