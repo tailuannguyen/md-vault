@@ -8,7 +8,7 @@ The vault uses plain Markdown for Obsidian and terminal navigation. Notes cover 
 
 ## Coursework
 
-- [Natural language processing — CMPT 413/713](nlp.md): course overview and eight lecture notes, with linked foundational derivations for language models, logistic regression, neural networks, and Word2vec.
+- [Natural language processing — CMPT 413/713](nlp.md): course overview, eight lecture notes with linked foundational derivations (language models, logistic regression, neural networks, and Word2vec), and six archived assignment and project notes (word segmentation, contextual spell checking, robust phrasal chunking, neural machine translation, prefix-tuning, and traceable SEC 10-K QA).
 - [GPU architecture and programming — CMPT 479/982](gpu_architecture.md): course overview, three lecture notes, four archived CUDA assignment and project notes (GEMM thread mapping, tiled/vectorized GEMM, 2D convolution, and 4-bit GPTQ quantization), and a short blog on CUDA fundamentals.
 - [Geometric modeling in computer graphics — CMPT 464/764](geometric_modeling.md): course overview and two archived 3D geometric modeling assignment notes (IM-NET neural implicit shape reconstruction and sharp-feature isosurface extraction with Dual Contouring, Neural Dual Contouring, and FlexiCubes).
 

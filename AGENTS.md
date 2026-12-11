@@ -3,7 +3,7 @@
 ## Start here
 
 - [README](README.md): the vault's purpose and organization.
-- [Natural language processing](nlp.md): course overview and NLP lecture outline.
+- [Natural language processing](nlp.md): course overview, NLP lecture outline, and archived assignments and project.
 - [GPU architecture and programming](gpu_architecture.md): course overview and GPU lecture outline.
 - [Geometric modeling in computer graphics](geometric_modeling.md): course overview and archived 3D geometric modeling assignments.
 

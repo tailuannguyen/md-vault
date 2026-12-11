@@ -11,12 +11,14 @@
             "id": "ec7a8cabd457c245",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_exact_dc.png"
+                "file": "natural_language_processing_cmpt_413/logistic_regression_derivations.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "shape_00004857_exact_dc"
+              "icon": "lucide-file",
+              "title": "logistic_regression_derivations"
             }
           }
         ]
@@ -188,6 +190,25 @@
   },
   "active": "ec7a8cabd457c245",
   "lastOpenFiles": [
+    "natural_language_processing_cmpt_413/language_model_derivations.md",
+    "natural_language_processing_cmpt_413/english_word_segmentation.md",
+    "natural_language_processing_cmpt_413/contextual_spell_checking_bert.md",
+    "natural_language_processing_cmpt_413/01a_history_and_representations.md",
+    "natural_language_processing_cmpt_413/01_nlp_introduction.md",
+    "natural_language_processing_cmpt_413/word2vec_training_derivations.md",
+    "natural_language_processing_cmpt_413/traceable_sec_10k_qa.md",
+    "natural_language_processing_cmpt_413/robust_phrasal_chunking_frozen_distilbert.md",
+    "natural_language_processing_cmpt_413/prefix_tuning_controlled_nlg.md",
+    "natural_language_processing_cmpt_413/neural_network_training_derivations.md",
+    "natural_language_processing_cmpt_413/neural_machine_translation_attention.md",
+    "natural_language_processing_cmpt_413/logistic_regression_derivations.md",
+    "natural_language_processing_cmpt_413/04_neural_networks.md",
+    "natural_language_processing_cmpt_413/02_text_classification.md",
+    "natural_language_processing_cmpt_413/01b_language_models.md",
+    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_exact_dc.png",
+    "natural_language_processing_cmpt_413/assets/prefix_tuning_controlled_nlg/training_bleu_comparison.png",
+    "natural_language_processing_cmpt_413/assets/prefix_tuning_controlled_nlg",
+    "natural_language_processing_cmpt_413/assets",
     "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_dmc.png",
     "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_approx_dc.png",
     "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00003173_flexicubes.png",
@@ -199,10 +220,7 @@
     "geometric_modeling.md",
     "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_flexicubes.png",
     "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_ndc.png",
-    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00004857_exact_dc.png",
     "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00003173_dmc.png",
-    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00003173_ndc.png",
-    "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/shape_00003173_approx_dc.png",
     "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/qef_exact.pdf",
     "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring/qef_approximated.pdf",
     "geometric_modeling_cmpt_464/assets/isosurface_extraction_dual_contouring",
@@ -216,27 +234,11 @@
     "gpu_architecture_and_programming_cmpt_479/gpu_memory_and_performance.md",
     "gpu_architecture_and_programming_cmpt_479/introduction_and_parallel_programming.md",
     "gpu_architecture_and_programming_cmpt_479/tiled_and_vectorized_cuda_gemm.md",
-    "natural_language_processing_cmpt_413/02_text_classification.md",
-    "natural_language_processing_cmpt_413/03_logistic_regression.md",
-    "natural_language_processing_cmpt_413/01b_language_models.md",
-    "natural_language_processing_cmpt_413/language_model_derivations.md",
-    "natural_language_processing_cmpt_413/01a_history_and_representations.md",
-    "natural_language_processing_cmpt_413/01_nlp_introduction.md",
-    "natural_language_processing_cmpt_413/06_word2vec.md",
     "natural_language_processing_cmpt_413/raw_files/L2-classification.pdf",
     "natural_language_processing_cmpt_413/raw_files/L1-intro.pdf",
-    "natural_language_processing_cmpt_413/raw_files/L1b-language-models.pdf",
-    "natural_language_processing_cmpt_413/raw_files/L1a-intro-2.pdf",
-    "natural_language_processing_cmpt_413/05_word_vectors.md",
-    "natural_language_processing_cmpt_413/neural_network_training_derivations.md",
-    "natural_language_processing_cmpt_413/word2vec_training_derivations.md",
-    "natural_language_processing_cmpt_413/logistic_regression_derivations.md",
-    "README.md",
     "Untitled 2.canvas",
     "Untitled 1.canvas",
     "Untitled.canvas",
-    "gpu_architecture.md",
-    "nlp.md",
     "natural_language_processing_cmpt_413/graphs/knowledge_graph.canvas"
   ]
 }
